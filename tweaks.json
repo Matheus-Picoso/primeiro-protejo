@@ -1,0 +1,53 @@
+{
+  "consoleColor": {
+    "type": "color",
+    "value": "#fbc02d",
+    "name": "Console Color",
+    "group": "Visual"
+  },
+  "lcdColor": {
+    "type": "color",
+    "value": "#9fbc97",
+    "name": "LCD Base Color",
+    "group": "Visual"
+  },
+  "pixelOnColor": {
+    "type": "color",
+    "value": "#181a18",
+    "name": "Pixel On Color",
+    "group": "Visual"
+  },
+  "pixelOffColor": {
+    "type": "color",
+    "value": "#8fae87",
+    "name": "Pixel Off Color",
+    "group": "Visual"
+  },
+  "initialSpeed": {
+    "type": "number",
+    "value": 5,
+    "min": 2,
+    "max": 10,
+    "step": 1,
+    "name": "Initial Speed (Hz)",
+    "group": "Gameplay"
+  },
+  "maxSpeed": {
+    "type": "number",
+    "value": 20,
+    "min": 10,
+    "max": 30,
+    "step": 1,
+    "name": "Max Speed (Hz)",
+    "group": "Gameplay"
+  },
+  "soundVolume": {
+    "type": "number",
+    "value": 0.2,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "name": "Sound Volume",
+    "group": "Audio"
+  }
+}
